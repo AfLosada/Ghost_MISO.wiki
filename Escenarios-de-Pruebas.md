@@ -1,5 +1,3 @@
-# Escenarios de Pruebas
-
  Funcionalidad | Herramienta | Descripción 
  -- | -- | -- |
  Crear una página | Playwright | Al hacer el login de manera correcta se puede crear una página y en esta crear una card de tipo markdown. Se verifica el resultado al salir de la página de edición y volver a esta página seleccionándola en la lista y verificando que tiene los nuevos contenidos. Se revisan las funcionalidades de listar páginas y crear una página |
