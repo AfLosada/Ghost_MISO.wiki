@@ -1,0 +1,3 @@
+Herramienta | Pros | Cons
+----------- | ---- | ----
+Playwright  | <ul><li>API similar a Jest</li><li>Buena herramienta para grabar pruebas</li><li>Facil revisar los resultados de las pruebas</li><li>Orientado a pruebas</li><li>Se puede automatizar el signup y el login</li></ul> | <ul><li>Los selectores automáticos son `flaky`, pues aveces usan el camino fácil y este no se mantiene en todas las pruebas necesariamente</li><li>Hay una curva de aprendizaje, especialmente para el login y el signup</li></ul>
