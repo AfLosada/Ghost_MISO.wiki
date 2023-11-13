@@ -10,5 +10,9 @@ Crear un tag interno | Cypress | Al hacer el login de manera correcta se puede c
 Validar el ingreso de información para un tag | Cypress | Al hacer el login de manera correcta arroja un valor de error si la información ingresada en el campo de color es errada |
 Eliminar tag | Cypress | Al hacer el login de manera correcta, se edita un tag y se elimina |
 Editar tag | Cypress | Al hacer el login de manera correcta se edita la información de un tag de manera correcta |
-Crear page | Cypress | Al hacer el login de manera correcta se puede crear una página y en esta crear una card de tipo markdown. Dentro de esta prueba se valida la creacion de una pagina vacia, sin titulo ni contenido, pagina con titulo, pero sin contenido y pagina con titulo y contenido|
-Crear post | Cypress| Al hacer login correctamente se crea un post en el cual se valida que la creacion de post se permita hacer con un post sin titulo ni contenido,  un post con titulo y sin contenido, un post con contenido y sin titulo y la publicacion de un post con titulo y contenido|
+Ver la vista previa de un post | Cypress | Al hacer el login de manera correcta se lista los posts, se abre el editor, se llena un titulo y se ve la vista previa
+Despublicar el post mas reciente y eliminarlo | Cypress | Al hacer el login de manera correcta se se lista los posts publicados, se selecciona el post mas reciente, se los selecciona, se abre las opciones y se lo elimina
+Ver estadisticas del ultimp post | Cypress | Al hacer el login de manera correcta se se lista los posts publicados, se selecciona las estadisticas del post mas reciente, se lo edita y se sepublica
+Publicar un post | Cypress | Al hacer el login de manera correcta se se lista los posts, se crea un post con un tilulo y se lo publica
+Editar un post publicado | Cypress | Al hacer el login de manera correcta se se lista los posts publicados, se selecciona el post mas reciente, se edita el titulo y se lo actualiza
+
