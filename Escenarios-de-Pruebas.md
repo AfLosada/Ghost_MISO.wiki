@@ -8,3 +8,5 @@
 Crear un tag publico | Cypress | Al hacer el login de manera correcta se puede crear un nuevo tag publico, con color, nombre y descripción |
 Crear un tag interno | Cypress | Al hacer el login de manera correcta se puede crear un nuevo tag interno, con color, nombre y descripción |
 Validar el ingreso de información para un tag | Cypress | Al hacer el login de manera correcta arroja un valor de error si la información ingresada en el campo de color es errada |
+Eliminar tag | Cypress | Al hacer el login de manera correcta, se edita un tag y se elimina |
+Editar tag | Cypress | Al hacer el login de manera correcta se edita la información de un tag de manera correcta |
