@@ -10,3 +10,4 @@ Crear un tag interno | Cypress | Al hacer el login de manera correcta se puede c
 Validar el ingreso de información para un tag | Cypress | Al hacer el login de manera correcta arroja un valor de error si la información ingresada en el campo de color es errada |
 Eliminar tag | Cypress | Al hacer el login de manera correcta, se edita un tag y se elimina |
 Editar tag | Cypress | Al hacer el login de manera correcta se edita la información de un tag de manera correcta |
+Crear page | Cypress | Al hacer el login de manera correcta se puede crear una página y en esta crear una card de tipo markdown. Dentro de esta prueba se valida la creacion de una pagina vacia, sin titulo ni contenido, pagina con titulo, pero sin contenido y pagina con titulo y contenido|
