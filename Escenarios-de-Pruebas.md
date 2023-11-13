@@ -11,3 +11,4 @@ Validar el ingreso de información para un tag | Cypress | Al hacer el login de 
 Eliminar tag | Cypress | Al hacer el login de manera correcta, se edita un tag y se elimina |
 Editar tag | Cypress | Al hacer el login de manera correcta se edita la información de un tag de manera correcta |
 Crear page | Cypress | Al hacer el login de manera correcta se puede crear una página y en esta crear una card de tipo markdown. Dentro de esta prueba se valida la creacion de una pagina vacia, sin titulo ni contenido, pagina con titulo, pero sin contenido y pagina con titulo y contenido|
+Crear post | Cypress| Al hacer login correctamente se crea un post en el cual se valida que la creacion de post se permita hacer con un post sin titulo ni contenido,  un post con titulo y sin contenido, un post con contenido y sin titulo y la publicacion de un post con titulo y contenido|
