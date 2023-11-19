@@ -1,4 +1,13 @@
- Funcionalidad | Herramienta | Descripción v5 | Cambios v4 |
+## Escenarios elegidos para pruebas de regresión visual
+
+1. Crear una página
+2. Publicar una página
+3. Dejar de programar la publicación de una página.
+4. XXX
+5. XXX
+
+
+Funcionalidad | Herramienta | Descripción v5 | Cambios v4 |
  -- | -- | -- | -- |
  Crear una página | Playwright | Al hacer el login de manera correcta se puede crear una página y en esta crear una card de tipo markdown. Se verifica el resultado al salir de la página de edición y volver a esta página seleccionándola en la lista y verificando que tiene los nuevos contenidos. Se revisan las funcionalidades de listar páginas y crear una página | La creación de páginas tuvo unos cambios en los selectores y en las descripciones del menu de cards.  |
  Editar una página | Playwright | Al hacer el login de manera correcta se puede editar una página ya creada. Se puede seleccionar uno de los componentes hijos y editarlo. Además se verifica el resultado al salir de la página de edición y volver a la página, viendo los cambios. Se revisan las funcionalidades de listar páginas y editar una página. | La edición de página tuvo unos cambios en el uso de selectores.  |
