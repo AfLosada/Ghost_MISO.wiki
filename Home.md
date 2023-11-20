@@ -16,5 +16,5 @@ ____________
 
 **Pros y contras VRT**
 
-* [ResembleJS]()
+* [ResembleJS](https://github.com/AfLosada/Ghost_MISO/wiki/Pros-&-Cons-VRT#pros-y-contras-de-backstopjs)
 * [BackstopJS]()
