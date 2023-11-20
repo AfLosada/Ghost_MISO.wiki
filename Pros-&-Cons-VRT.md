@@ -9,7 +9,8 @@ Permite configurar muchos aspectos de las pruebas de regresión visual | Depende
 Contempla tanto escenarios como generación de reporte, lo cual la hace mas integral | Solo permite automatizar Chrome como navegador
   | Unicamente está integrada con Puppeteer, lo cual restringe el uso de otras herramientas automatizadoras
 
-#Pros y contras de ResembleJS
+# Pros y contras de ResembleJS
+
 
 
 Pros | Contras
@@ -17,8 +18,10 @@ Pros | Contras
 Permite conocer la diferencia entre dos imágenes mediante un script | No ofrece herramientas para generar reportes o automatizacion de pruebas
 Permite evaluar la diferencia de imágenes a medida que se toman pantallazos en los tests | Alto consumo de recursos computacionales
 Documentación clara y concisa, que facilita la implementación y uso | Fuerte dependencia de otras librerías
-Brinda versatilidad para incorporar en cualquier herramienta de automatización |  
-Permite customizar los reportes acorde a las necesidades de la empresa con mayor facilidad |  
+Brinda versatilidad para incorporar en cualquier herramienta de automatización | Resemble tiene dificultades para detectar cambios sutiles en las imágenes, especialmente si las imágenes son muy similares entre sí. Esto puede resultar en falsos negativos o falsos positivos.
+Permite customizar los reportes acorde a las necesidades de la empresa con mayor facilidad | Al comparar capturas de pantalla, pueden haber cambios notables cuando una página ha modificado solo una imagen, incluso es posible que todos los componentes estén en su lugar. Esta situación puede dar lugar a falsos positivos, ya que la herramienta se basa en la comparación de colores.
+Es bastante flexible en cuanto a los parámetros de color, browser, urls, ancho y alto de las interfaces que se deben probar |  
+
 
 
 
