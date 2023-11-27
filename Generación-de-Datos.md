@@ -30,3 +30,18 @@ Total: 120 = 40 escenarios * 3 estrategias de prueba.
 
 La implementación de esta funcionalidad la puedes [encontrar acá](https://github.com/AfLosada/Ghost_MISO/tree/main/pruebas-aleatorias/pages)
 
+### Escenarios de Tags
+
+1. Crear Tag Positivo
+2. Crear Tag Negativo
+3. Crear internal tag Positivo
+4. Crear internal tag Negativo
+5. Eliminar tag Positivo
+6. Eliminar tag Negativo
+7. Editar tag Positivo
+8. Editar tag Negativo
+9. Validar color Positivo
+10. Validar color negativo Negativo
+
+10 * 3 = 30 Escenarios
+
