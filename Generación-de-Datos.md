@@ -9,7 +9,7 @@ Total: 40
 
 Para cada uno de los escenarios funcionales, se van a usar las tres estrategias de generación de datos: `apriori`, `dinámica`, `aleatoria`. La implementación de cada una se ve en los ejemplos de cada escenario, pues usamos estrategias distintas para cada uno.
 
-Total: 120. 40 escenarios * 3 estrategias de prueba.
+Total: 120 = 40 escenarios * 3 estrategias de prueba.
 
 ## Detalle
 
