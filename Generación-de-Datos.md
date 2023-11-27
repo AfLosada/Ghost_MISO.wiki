@@ -28,4 +28,5 @@ Total: 120. 40 escenarios * 3 estrategias de prueba.
 
 10 * 3 = 30 Escenarios
 
+La implementación de esta funcionalidad la puedes [encontrare acá](https://github.com/AfLosada/Ghost_MISO/tree/main/pruebas-aleatorias/pages)
 
