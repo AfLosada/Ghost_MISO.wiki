@@ -23,7 +23,7 @@ Total: 120. 40 escenarios * 3 estrategias de prueba.
 6. Publicar Página Negativo
 7. Programar Página Positivo
 8. Programar Página Negativo
-9. Desprgramar Página Positivo
+9. Desprogramar Página Positivo
 10. Desprogramar Página Negativo
 
 10 * 3 = 30 Escenarios
