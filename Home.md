@@ -18,3 +18,17 @@ ____________
 
 * [ResembleJS](https://github.com/AfLosada/Ghost_MISO/wiki/Pros-&-Cons-VRT#pros-y-contras-de-backstopjs)
 * [BackstopJS](https://github.com/AfLosada/Ghost_MISO/wiki/Pros-&-Cons-VRT#pros-y-contras-de-resemblejs)
+
+### Semana 8
+
+[**Estrategia de Pruebas**](https://drive.google.com/file/d/1mccyJiG-xOkxnQjz7ozurjCJKT8y18Pd/view)
+
+[**Video de Estrategia de Pruebas**](https://youtu.be/Oi1F6EiQUFQ)
+
+[**Pros & Cons**](https://github.com/AfLosada/Ghost_MISO/wiki/Pros-&-Cons-Estrategia#generacion-de-datos)
+
+[**Gantt**](https://drive.google.com/file/d/19MscUdVKirV3EvW6rzUZRJE4eZMjxPFY/view)
+
+[**Inventario de pruebas exploratorias**](https://github.com/AfLosada/Ghost_MISO/wiki/Inventario-Pruebas-Exploratorias)
+
+[**Código**](https://github.com/AfLosada/Ghost_MISO/tree/main/semana1) `dice semana 1, porque es la primera semana de la estrategia de pruebas`
