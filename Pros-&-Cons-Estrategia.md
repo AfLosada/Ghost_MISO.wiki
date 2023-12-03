@@ -40,4 +40,13 @@ Pros | Contras
 -- | --
 Facil configuración | Dependencia de una API externa
 Multiples tipos de datos ya creados | Hay una cantidad finita de tipos de datos generados, para casos específicos no funciona tan bien. 
+No se integra en el código, hay que leer un archivo CSV con los datos autogenerados | ----- 
+
+## FakerJs
+
+
+Pros | Contras
+-- | --
+Muy configurable. | No tiene tanta variedad de configuración prehechas que sean de utilidad (por ejemplo como los diferentes tipos de Mockaroo)
+Se integra de manera directa en el código. Fácil de automatizar en la generación de escenarios| Se integra de manera directa en el código. Está acoplado a los datos que se usan y toca inventarse una estrategia para manejar la integración con varias apis de pruebas. 
 
