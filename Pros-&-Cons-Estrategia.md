@@ -48,5 +48,5 @@ No se integra en el código, hay que leer un archivo CSV con los datos autogener
 Pros | Contras
 -- | --
 Muy configurable. | No tiene tanta variedad de configuración prehechas que sean de utilidad (por ejemplo como los diferentes tipos de Mockaroo)
-Se integra de manera directa en el código. Fácil de automatizar en la generación de escenarios| Se integra de manera directa en el código. Está acoplado a los datos que se usan y toca inventarse una estrategia para manejar la integración con varias apis de pruebas. 
+Se integra de manera directa en el código. Fácil de automatizar en la generación de escenarios| Se integra de manera directa en el código. Está acoplado a los datos que se usan y toca idear una estrategia para manejar la integración con varias apis de pruebas. 
 
