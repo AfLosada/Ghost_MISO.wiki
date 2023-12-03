@@ -8,7 +8,7 @@ _______________
 * Andres Pelaez Gaviria
 _______________
 
-### Semana 6 
+## Semana 6 
 ____________
 
 **Video Conclusiones semana 6**
@@ -19,7 +19,7 @@ ____________
 * [ResembleJS](https://github.com/AfLosada/Ghost_MISO/wiki/Pros-&-Cons-VRT#pros-y-contras-de-backstopjs)
 * [BackstopJS](https://github.com/AfLosada/Ghost_MISO/wiki/Pros-&-Cons-VRT#pros-y-contras-de-resemblejs)
 
-### Semana 8
+## Semana 8
 
 [**Estrategia de Pruebas**](https://drive.google.com/file/d/1mccyJiG-xOkxnQjz7ozurjCJKT8y18Pd/view)
 
